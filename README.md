@@ -9,7 +9,7 @@ clean, well-documented code.
 
 ### Featured projects
 
-| Project | What it shows |
+| Project Name | What it shows |
 |---|---|
 | **[Weather on InfluxDB](https://github.com/gandinelliPaolo/weather-influxdb)** · [documentation site](https://gandinellipaolo.github.io/weather-influxdb/) | Five years of hourly weather for 36 cities loaded into InfluxDB: data-quality checks while loading, Flux queries, incremental clustering, charts. |
 | **docMaker** *(coming soon)* | A command-line tool that turns any Python project into a browsable documentation site: package graph, class diagrams, API, and pages written by the author. |
