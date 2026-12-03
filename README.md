@@ -1,7 +1,8 @@
 ## Hi, I'm Paolo Gandinelli
 
-Python developer working on data. I want to put what I have learned to work
-in data analysis and modelling, with numerical approaches (statistics, machine
+**MSc in Computer Engineering · University of Brescia · 2024 – 2026**
+
+I want to put what I have learned to work in data analysis and modelling, with numerical approaches (statistics, machine
 learning) as well as visual ones, through a range of visualisation techniques.
 
 I build pipelines that load, check and query large datasets, and I care about
